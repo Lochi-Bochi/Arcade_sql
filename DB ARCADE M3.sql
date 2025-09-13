@@ -44,7 +44,7 @@ nombre_juego VARCHAR(20) NOT NULL,
 CREATE TABLE juego_y_categoria (
 id_juego INT FOREIGN KEY REFERENCES juegos(id_juego),
 id_categoria INT FOREIGN KEY REFERENCES categorias(id_categoria)
-)
+);
 
 CREATE TABLE categorias (
 id_categoria INT PRIMARY KEY IDENTITY(1,1),
@@ -252,5 +252,6 @@ BEGIN
 
       SELECT * FROM juegos;
 END
+
 
 EXECUTE updatejuego 3, 'Fortnite'
